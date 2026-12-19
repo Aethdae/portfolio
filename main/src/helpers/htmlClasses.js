@@ -1,0 +1,1 @@
+export const baseClass = "flex justify-center bg-white"
